@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CENIVIA</title>
+  <link rel="stylesheet" href="STYLE.CSS">
+</head>
+
+<body>
+
+<header class="navbar">
+  <div class="logo">🎬 CENIVIA</div>
+  <nav>
+    <a href="#accueil">Accueil</a>
+    <a href="#films">Films</a>
+    <a href="#favoris">Favoris</a>
+  </nav>
+  <input type="text" id="search-input" placeholder="Rechercher..." class="search">
+</header>
+
+<section id="accueil" class="hero">
+  <div class="overlay">
+    <h1>Découvrez les meilleurs films 🎬</h1>
+    <p>Explorez, recherchez et ajoutez vos films préférés</p>
+    <button>Explorer maintenant</button>
+
+    <div class="categories">
+      <span class="category-btn active">TOUS</span>
+      <span class="category-btn">ACTION</span>
+      <span class="category-btn">COMEDIE</span>
+      <span class="category-btn">DRAME</span>
+    </div>
+  </div>
+</section>
+
+<section id="films" class="movies-section">
+  <h2>FILMS POPULAIRES</h2>
+  <div id="movies-container"></div>
+</section>
+
+<!-- 🎬 Modal Details -->
+<div id="movie-modal" class="modal" style="display:none;">
+  <div class="modal-content">
+    <span class="modal-close">&times;</span>
+    <img id="modal-image" src="">
+    <h2 id="modal-title"></h2>
+    <p><strong>Catégorie:</strong> <span id="modal-category"></span></p>
+    <p><strong>Réalisateur:</strong> <span id="modal-director"></span></p>
+    <p id="modal-description"></p>
+    <button id="modal-fav-btn">Ajouter aux favoris</button>
+  </div>
+</div>
+
+<section id="favoris" class="favorites-section">
+  <h2>Mes Favoris ❤️</h2>
+  <div id="favorites-container"></div>
+</section>
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <div class="footer-section">
+      <h3>CENIVIA 🎬</h3>
+      <p>Plateforme pour découvrir les meilleurs films.</p>
+    </div>
+
+    <div class="footer-section">
+      <h3>Navigation</h3>
+      <ul>
+        <li><a href="#">Accueil</a></li>
+        <li><a href="#">Films</a></li>
+        <li><a href="#">Favoris</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h3>Contact</h3>
+      <p>Email: contact@cenivia.com</p>
+      <p>Tel: +212 600000000</p>
+    </div>
+
+  </div>
+
+  <p class="copyright">© 2026 CENIVIA</p>
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

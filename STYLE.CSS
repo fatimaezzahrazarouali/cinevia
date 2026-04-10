@@ -1,0 +1,426 @@
+* {
+
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #000;
+  color: #fff;
+}
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: rgba(0,0,0,0.9);
+}
+
+.logo {
+  color: #ff2c2c;
+  font-weight: bold;
+}
+
+.navbar nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #fff;
+}
+
+.search {
+  padding: 8px;
+  border-radius: 5px;
+  border: none;
+}
+
+
+.hero {
+  height: 80vh;
+  background: url('cinema.jpg') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  top: 0;
+  left: 0;
+}
+
+.overlay {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+}
+
+.overlay h1 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.overlay p {
+  margin-bottom: 20px;
+}
+
+.overlay button {
+  background: red;
+  border: none;
+  padding: 12px 25px;
+  color: #fff;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.categories {
+  margin-top: 20px;
+}
+
+.categories span {
+  background: #444;
+  padding: 8px 15px;
+  margin: 5px;
+  border-radius: 8px;
+  display: inline-block;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.categories span:hover {
+  background: #666;
+}
+
+.category-btn.active {
+  background: #ff2c2c;
+}
+
+#movies-container {
+  padding: 40px;
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(3, 1fr);
+  max-width: 1400px;
+  margin: 0 auto;
+}
+.movies {
+  padding: 40px;
+}
+
+.movies h2 {
+  margin-bottom: 20px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 30px;
+  padding: 20px;
+
+}
+
+.card {
+  background: #2f2f2f;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+  transition: transform 0.3s;
+  
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.stars {
+  color: #ff2c2c;
+  font-size: 20px;
+  text-align: center;
+  padding: 5px 0;
+}
+
+.card img {
+  width: 100%;
+}
+
+.info {
+  display: flex; /* Bach nthkkmo f lalignement */
+  flex-direction: column; /* Bach i-ji l-h3 fo9 l-button */
+  align-items: center; /* HADI HIYA LI KAT-JIBHOM F LWEST NICHAN */
+  justify-content: center; /* Bach ijiw mwest hta mn lfou9 o lteht */
+ 
+  width: 90%;
+  
+ 
+  text-align: center;
+  margin-top: 15px;
+}
+
+.info h3 {
+  width: 100%; /* Bach ikhod l-blaca kamla mwest */
+  font-size: 14px;
+  color: #fff;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+  background: transparent;
+  padding: 0;
+}
+
+.details-btn {
+  width: fit-content;
+  background-color: #ff2c2c;
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  font-size: 12px;
+  cursor: pointer;
+  border-radius: 20px;
+  transition: background 0.3s;
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+
+.details-btn:hover {
+  background-color: #cc0000;
+}
+
+.category-tag {
+  background: #ff2c2c;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+.info2{
+  background-color: #6e6e6e;
+  width: 10%;
+  text-align: center;
+  margin-top: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+  border: none;
+  padding: 8px 50px;
+  font-size: 11px;
+  cursor: pointer;
+  border-radius:30px;
+}
+.inf{
+  background-color: #ff2c2c;
+  color: #efeded;
+}
+
+
+.footer {
+  background-color: #111;
+  color: #fff;
+  padding: 40px 20px 20px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.footer-section {
+  width: 30%;
+  margin-bottom: 20px;
+}
+
+.footer-section h3 {
+  margin-bottom: 10px;
+  color: #00bcd4;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 8px;
+}
+
+.footer-section ul li a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.footer-section ul li a:hover {
+  text-decoration: underline;
+}
+
+.footer .copyright {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 13px;
+  color: #aaa;
+}
+
+
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.8);
+  animation: fadeIn 0.3s;
+}
+
+.modal-content {
+  background: #111;
+  margin: 5% auto;
+  padding: 20px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 600px;
+  position: relative;
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+.modal-content img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.modal-close {
+  color: #fff;
+  position: absolute;
+  right: 20px;
+  top: 15px;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.modal-close:hover {
+  color: #ff2c2c;
+}
+
+#modal-description {
+  line-height: 1.6;
+  margin: 15px 0;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.movies-section, .favorites-section {
+  padding: 40px;
+  background: #111;
+}
+
+.movies-section h2, .favorites-section h2 {
+  text-align: left;
+  margin-bottom: 30px;
+  color: #ff2c2c;
+  font-size: 28px;
+}
+
+.favorites-section h2::after {
+
+  margin-left: 10px;
+}
+
+#favorites-container {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+}
+
+#favorites-container p {
+  text-align: center;
+  color: #aaa;
+  grid-column: 1 / -1;
+}
+
+
+@media (max-width: 768px) {
+  .footer-section {
+    width: 100%;
+  }
+  #movies-container {
+    grid-template-columns: 1fr;
+  }
+  .modal-content {
+    margin: 10% auto;
+    width: 95%;
+  }
+}
+
+@media (max-width: 1200px) {
+  #movies-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+#modal-fav-btn {
+  background: #ff2c2c;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100%;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+#modal-fav-btn:hover {
+  background: #cc0000;
+  transform: scale(1.05);
+}
+
+#modal-fav-btn.favorited {
+  background: #28a745;
+  color: white;
+}
+
+#modal-fav-btn.favorited:hover {
+  background: #218838;
+}
+.remove-btn {
+  background: #c11010;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  margin: 10px 0px;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+.remove-btn:hover {
+  background: red;
+}
+
+#favorites-container .card {
+  background: #2f2f2f;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+  transition: transform 0.3s;
+}
